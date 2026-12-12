@@ -1,6 +1,6 @@
 cask "nes-wallpaper" do
-  version "1.3.0"
-  sha256 "a2eddfb025e4b792f0d7826d7ea8b692308739b1df54d9dbbf1b951e45dca69f"
+  version "1.4.0"
+  sha256 "c51eb668eb68d119158286611534ae4d10d6e426995f9d3dd1026e49d7280d91"
 
   url "https://github.com/WolffTech/nes-wallpaper/releases/download/v#{version}/NES-Wallpaper-#{version}.dmg"
   name "NES Wallpaper"
