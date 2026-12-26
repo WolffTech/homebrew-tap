@@ -1,6 +1,6 @@
 cask "constellation" do
-  version "0.12.0"
-  sha256 "99b7a743986eba403470150f7118c4ff1895a5963dfa9aea3b77f706cb03d7d3"
+  version "0.12.1"
+  sha256 "1d68ec6f0c5a5be735b764bf854b5b88cde516098baa920b9951df74189bb97f"
 
   url "https://github.com/WolffTech/constellation/releases/download/v#{version}/Constellation-#{version}.dmg"
   name "Constellation"

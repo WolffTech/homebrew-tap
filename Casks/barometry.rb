@@ -1,6 +1,6 @@
 cask "barometry" do
-  version "1.3.0"
-  sha256 "49272a265e3f4da75d610cce89c29df9ca39193c16807e7d46a9bbd3ab50760d"
+  version "1.3.2"
+  sha256 "c74922038e73acfe0954ea96b98460334f45510cc43a587c59ae6b5eb0c7a73b"
 
   url "https://github.com/WolffTech/barometry/releases/download/v#{version}/Barometry-#{version}.dmg"
   name "Barometry"
